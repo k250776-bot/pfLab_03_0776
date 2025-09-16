@@ -14,7 +14,7 @@ int main()
     printf("Enter your English marks:");
     scanf("%d",&course3);
     
-    total_marks=course1+course2+course3;.//suming courses marks
+    total_marks=course1+course2+course3;//suming courses marks
     percentage_of_your_result=total_marks/300;//sum of marks divide by 300 ; each of 100 marks
     percentage=percentage_of_your_result*100;
     
